@@ -1,0 +1,24 @@
+# Marked Geodesic Lengths Determine a Negatively Curved Metric up to Finitely Many Choices, Given Curvature Bounds
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-30)  
+**Permanent record:** https://mathpreprints.org/VRCHH.LDBNV  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25810739  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25810738
+
+## Abstract
+
+We prove that only finitely many smooth closed connected Riemannian manifolds of a given dimension at least four with sectional curvature between −κ and −1 can share one marked length spectrum, up to isometries that respect the marking. Burns and Katok conjectured in 1985 that there is only one. The number is bounded in terms of the dimension, κ and the diameter of one of the manifolds. No bound on derivatives of curvature or on the injectivity radius is needed. The count follows from a uniform neighbourhood of rigidity. If two closed negatively curved manifolds of the same dimension have the same marked length spectrum, and their universal covers admit an equivariant quasi-isometric embedding whose errors are small in terms of the dimension and the curvature bounds of the target alone, then the marking comes from an isometry. When one of the two diameters is bounded as well, every marking that preserves lengths and does not come from an isometry has a uniform gap above one in the mean speed of every locally Lipschitz map into the target that realizes it. If in addition both sectional curvatures lie between −κ and −1, then the mean logarithm of the smallest angular determinant between the first and the last focal time has a uniform positive lower bound. Under common sectional curvature bounds we also prove compactness in local measure for the differentials of the conjugacies between the geodesic flows. The full Burns–Katok conjecture remains open in dimension four and higher.
+
+## Contents
+
+- `paper/marked_length_spectrum_finiteness_v1.pdf`: the paper (v1, 60 pages).
+- `paper/marked_length_spectrum_finiteness_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
