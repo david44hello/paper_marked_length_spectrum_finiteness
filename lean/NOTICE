@@ -1,0 +1,7 @@
+ContactRigidity/Defs/Anosov.lean
+ContactRigidity/Defs/Basic.lean
+ContactRigidity/Marked/Basic.lean
+ContactRigidity/Marked/FreeFlow.lean
+Copyright (C) Dave Goel 2026--now. These four files retain their original Apache-2.0 grant unchanged.
+Original release at https://github.com/david44hello/paper_smooth_conjugacy_contact_anosov_flows/tree/b6c9cf08b620f7e0b4f355e28ea617af00984f11/lean/ContactRigidity
+The full original terms for those files are in third_party/Apache-2.0.txt and third_party/NOTICE-ContactRigidity.

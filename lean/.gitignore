@@ -1,0 +1,6 @@
+/.lake/
+/versions/
+/build/
+*.olean
+*.ilean
+*.trace
